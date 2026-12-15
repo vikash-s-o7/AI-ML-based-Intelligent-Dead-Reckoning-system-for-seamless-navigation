@@ -1,0 +1,10 @@
+
+No.	Module Name	Description
+1	User Authentication Module	User registration, login and profile management.
+2	Sensor Data Collection Module	Collects accelerometer, gyroscope and magnetometer data.
+3	GPS Location Tracking Module	Collects GPS coordinates when GPS signals are available.
+4	Dead Reckoning Module	Estimates the user's current position using previous position and movement data.
+5	AI/ML Prediction Module	Uses machine learning to predict movement direction, distance and position.
+6	Sensor Fusion Module	Combines GPS and sensor data to improve location accuracy.
+7	Intelligent Navigation Module	Provides continuous navigation even when GPS signals are weak or unavailable.
+8	Map Visualization and History Module	Displays the user's route, current position and previously travelled paths
